@@ -2,6 +2,8 @@
 
 I'm an infrastructure and software engineer in London. I build and operate production platforms in Go and Python, across AWS, Kubernetes and distributed systems. I also work on observability, developer experience and AI tooling.
 
+My main interests are distributed systems, security and systems performance.
+
 There's more about my work and projects at [petrosxen.com](https://www.petrosxen.com).
 
 ## Projects
