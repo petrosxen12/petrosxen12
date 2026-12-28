@@ -1,21 +1,23 @@
-# Hi, I'm Petros
+Hi, I'm Petros 👋
 
-I'm an infrastructure and software engineer in London. I build and operate production platforms in Go and Python, across AWS, Kubernetes and distributed systems. I also work on observability, developer experience and AI tooling.
+I'm an infrastructure and software engineer in London. Most of my side projects start with a question I can't leave alone, usually about systems, performance or security. Then I build something to find out.
 
-My main interests are distributed systems, security and systems performance.
+**Why didn't they just use FUSE?**<br>
+XTX Markets wrote their own filesystem, and I didn't know FUSE well enough to say why they passed on it. So I wrote a small one in Go. Along the way I learned that a disk can run out of inodes with space still free, and that a "finished" write might not be on the disk yet.
 
-There's more about my work and projects at [petrosxen.com](https://www.petrosxen.com).
+**When should an AI be allowed to press the button?**<br>
+[sre-ai-agent](https://github.com/siloed-project/sre-ai-agent) pokes around my Kubernetes cluster and tells me on Telegram what it thinks is broken. It can suggest a fix, but it has to wait for my tap.
 
-## Projects
+**Could I be a tiny cloud provider for my friends?**<br>
+A friend kept running out of GitHub runner minutes, so I built some runners in my home lab. Every job gets a fresh one that's deleted afterwards, and a firewall keeps it out of the rest of my network.
 
-- **[sre-ai-agent](https://github.com/siloed-project/sre-ai-agent)**: investigates problems in my Kubernetes cluster and proposes fixes that wait for my approval. Python, LangChain, Claude.
-- **[spotui](https://github.com/petrosxen12/spotui)**: a Spotify player for the terminal. Go, Bubble Tea.
-- **[tiny_menu_bar](https://github.com/petrosxen12/tiny_menu_bar)**: CPU and memory in the Linux menu bar, built to use very little power. Go.
+**Why leave the terminal just to change a song?**<br>
+[spotui](https://github.com/petrosxen12/spotui) is a Spotify player with slash commands and Neovim-inspired keys.
 
-## Linux internals
+**How little energy can a menu bar app use?**<br>
+[tiny_menu_bar](https://github.com/petrosxen12/tiny_menu_bar) shows CPU and memory on Linux. I'm still trying to make it use less of both.
 
-Virtual memory management, the filesystem layer (VFS, page cache, inodes and dentries), cgroups and namespaces.
+**Can software parallelise itself?**<br>
+That one was my MEng dissertation at UCL.
 
-## Home lab
-
-I run a Kubernetes cluster on Hetzner with Terraform and Argo CD, and a Proxmox box for local AI models and self-hosted GitHub runners.
+Right now I'm playing with local AI models on the Proxmox box at home. There's more at [petrosxen.com](https://www.petrosxen.com).
