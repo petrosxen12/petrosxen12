@@ -6,7 +6,7 @@ I'm an infrastructure and software engineer in London. Most of my side projects 
 XTX Markets wrote their own filesystem, and I didn't know FUSE well enough to say why they passed on it. So I wrote a small one in Go. Along the way I learned that a disk can run out of inodes with space still free, and that a "finished" write might not be on the disk yet.
 
 **When should an AI be allowed to press the button?**<br>
-[sre-ai-agent](https://github.com/siloed-project/sre-ai-agent) pokes around my Kubernetes cluster and tells me on Telegram what it thinks is broken. It can suggest a fix, but it has to wait for my tap.
+[sre-ai-agent](https://github.com/siloed-project/sre-ai-agent) pokes around my Kubernetes cluster when I ask it what's broken on Telegram. It can suggest a fix, but it has to wait for my tap.
 
 **Could I be a tiny cloud provider for my friends?**<br>
 A friend kept running out of GitHub runner minutes, so I built some runners in my home lab. Every job gets a fresh one that's deleted afterwards, and a firewall keeps it out of the rest of my network.
@@ -15,7 +15,7 @@ A friend kept running out of GitHub runner minutes, so I built some runners in m
 [spotui](https://github.com/petrosxen12/spotui) is a Spotify player with slash commands and Neovim-inspired keys.
 
 **How little energy can a menu bar app use?**<br>
-[tiny_menu_bar](https://github.com/petrosxen12/tiny_menu_bar) shows CPU and memory on Linux. I'm still trying to make it use less of both.
+[tiny_menu_bar](https://github.com/petrosxen12/tiny_menu_bar) shows CPU and memory on Linux. My last round of fixes cut its own CPU time by about a third.
 
 **Can software parallelise itself?**<br>
 That one was my MEng dissertation at UCL.
